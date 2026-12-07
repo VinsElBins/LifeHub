@@ -4,22 +4,8 @@
   "name": "Karmine Corp",
   "acronym": "KC"
  },
- "generatedAt": "2026-12-06T21:52:30.436Z",
+ "generatedAt": "2026-12-07T15:19:45.582Z",
  "matches": [
-  {
-   "id": 1808144,
-   "status": "finished",
-   "at": "2026-12-05T13:30:00Z",
-   "opp": {
-    "name": "Movistar KOI",
-    "acronym": "MKOI"
-   },
-   "bo": 1,
-   "league": "Red Bull League of Its Own",
-   "serie": "2026",
-   "stage": "Group Stage",
-   "round": ""
-  },
   {
    "id": 1808147,
    "status": "finished",
